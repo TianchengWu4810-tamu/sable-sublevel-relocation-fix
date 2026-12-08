@@ -82,10 +82,6 @@ Install on both the client and server.
 
 **Author / 作者：** 名字代替谢指教
 
-This project was developed with substantial AI assistance, with technical requirements, integration testing, and in-game validation provided by the project owner.
-
-The project icon is an AI-generated conceptual illustration.
-
 This is an independent, unofficial compatibility project and is not affiliated with the developers of Sable or Create.
 
 ## License
