@@ -4,7 +4,7 @@
 
 Maintainer: 名字代替谢指教
 
-**Sable 子结构重定位修复** | 0.1.0-beta.2 | Minecraft 1.21.1 · NeoForge
+**Sable 子结构重定位修复** | 0.1.0-beta.3 | Minecraft 1.21.1 · NeoForge
 
 An unofficial compatibility patch that repairs Create Display Link references when Sable sublevels are copied, stored or reconstructed. It uses shared Sable serialization hooks instead of depending on individual copying tools. An optional Photomancy mapper is included.
 
@@ -16,7 +16,7 @@ Back up your world. Install the JAR on the server and all clients. Remove the ol
 | --- | --- |
 | Minecraft | 1.21.1 |
 | NeoForge | 21.1.228+ |
-| Sable | 2.0.5–2.0.6 (2.0.5 development baseline: phase1-skyphysics1; 2.0.6 statically checked, in-game test pending) |
+| Sable | 2.0.5 or later (2.0.5 development baseline: phase1-skyphysics1; 2.0.6 statically checked; later versions allowed but not individually verified) |
 | Create | 6.0.10 |
 | Sable Photomancy | 1.0.1, optional |
 

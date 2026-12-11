@@ -59,6 +59,6 @@ put('dev.rew1nd.sableschematicapi.compat.BlueprintRefTags','import dev.rew1nd.sa
 # Compile stubs then compile only the mod against that API surface.
 subprocess.run(['javac','--release','21','-d',str(st/'classes')]+[str(p) for p in st.rglob('*.java')],check=True)
 subprocess.run(['javac','--release','21','-proc:none','-cp',str(st/'classes'),'-d',str(out)]+[str(p) for p in (root/'src/main/java').rglob('*.java')],check=True)
-jar=root/'sable-sublevel-relocation-fix-0.1.0-beta.2.jar'
+jar=root/'sable-sublevel-relocation-fix-0.1.0-beta.3.jar'
 subprocess.run(['jar','--create','--file',str(jar),'-C',str(out),'.','-C',str(root/'src/main/resources'),'.'],check=True)
 print(jar)

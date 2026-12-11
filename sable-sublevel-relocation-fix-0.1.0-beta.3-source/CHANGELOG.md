@@ -1,8 +1,13 @@
 # Changelog
 
+## 0.1.0-beta.3
+
+- Remove the upper Sable dependency bound; allow 2.0.5 and later. Future versions are not individually verified.
+- No Java bytecode, mixin, or blueprint marker changes.
+
 ## 0.1.0-beta.2
 
-- Allow Sable 2.0.5 through 2.0.6 (inclusive).
+- Extend the allowed Sable range to 2.0.5 through 2.0.6.
 - Compared 2.0.5 phase1-skyphysics1 and 2.0.6: all relocation hook/API classes are byte-identical.
 - No Java bytecode, mixin, or blueprint marker changes.
 - Sable 2.0.6 in-game verification pending.

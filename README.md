@@ -31,7 +31,7 @@ Instead of patching individual structure tools, this mod integrates with Sable's
 |---|---|
 | Minecraft | 1.21.1 |
 | NeoForge | 21.1.228 or later (21.1.x) |
-| Sable | 2.0.5 / 2.0.6 |
+| Sable | 2.0.5+ |
 | Create | 6.0.10 |
 | Java | 21 or later |
 

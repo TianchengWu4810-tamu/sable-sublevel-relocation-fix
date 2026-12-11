@@ -1,6 +1,6 @@
 # Sable 子结构重定位修复
 
-版本：0.1.0-beta.1。适用于 Minecraft 1.21.1 / NeoForge，依赖 Sable 2.0.5（开发基线 phase1-skyphysics1）与 Create 6.0.10；Photomancy 1.0.1 可选。
+版本：0.1.0-beta.3。适用于 Minecraft 1.21.1 / NeoForge，依赖 Sable 2.0.5 及以上（2.0.5 开发基线 phase1-skyphysics1；2.0.6 已通过静态比较；后续版本开放加载，未逐一验证）与 Create 6.0.10；Photomancy 1.0.1 可选。
 
 修复 Sable 子结构复制、收纳、蓝图重建时 Create 显示连接器的目标坐标引用。采用公共序列化入口，不强制依赖工具枪。无持续 Tick 扫描。未确认目标时跳过，不猜测坐标。
 

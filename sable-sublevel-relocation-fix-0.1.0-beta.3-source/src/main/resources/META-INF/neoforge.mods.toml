@@ -3,7 +3,7 @@ loaderVersion="[4,)"
 license="MIT"
 [[mods]]
 modId="sable_relocation_fix"
-version="0.1.0-beta.2"
+version="0.1.0-beta.3"
 displayName="Sable SubLevel Relocation Fix"
 authors="名字代替谢指教"
 logoFile="icon.png"
@@ -25,7 +25,7 @@ side="BOTH"
 [[dependencies.sable_relocation_fix]]
 modId="sable"
 type="required"
-versionRange="[2.0.5,2.0.6]"
+versionRange="[2.0.5,)"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.sable_relocation_fix]]
