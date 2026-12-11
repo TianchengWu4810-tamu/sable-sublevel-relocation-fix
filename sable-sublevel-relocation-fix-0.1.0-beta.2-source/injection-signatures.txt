@@ -1,0 +1,7 @@
+PASS com.simibubi.create.content.redstone.displayLink.DisplayLinkBlockEntity.writeGatheredData(Lnet/minecraft/nbt/CompoundTag;)V
+PASS com.simibubi.create.content.redstone.displayLink.DisplayLinkBlockEntity.read(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$Provider;Z)V
+PASS com.simibubi.create.foundation.utility.BlockHelper.prepareBlockEntityData(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/nbt/CompoundTag;
+PASS com.simibubi.create.foundation.utility.BlockHelper.placeSchematicBlock(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/nbt/CompoundTag;)V
+PASS dev.ryanhcode.sable.sublevel.plot.ServerLevelPlot.save()Lnet/minecraft/nbt/CompoundTag;
+PASS dev.ryanhcode.sable.sublevel.plot.ServerLevelPlot.load(Lnet/minecraft/nbt/CompoundTag;)V
+PASS dev.ryanhcode.sable.api.schematic.SubLevelSchematicSerializationContext.setCurrentContext(Ldev/ryanhcode/sable/api/schematic/SubLevelSchematicSerializationContext;)V
